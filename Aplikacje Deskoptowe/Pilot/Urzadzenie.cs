@@ -4,7 +4,17 @@ using System.Text;
 
 namespace Pilot
 {
-    internal class Urzadzenie
+    public abstract class Urzadzenie
     {
+        public bool Wlaczone = false;
+        public void Wlacz()
+        {
+            Wlaczone = true;
+        }
+        public void Wylacz()
+        {
+            Wlaczone = false;
+        }
+        public abstract void ZwiekszUstawienie();
     }
 }

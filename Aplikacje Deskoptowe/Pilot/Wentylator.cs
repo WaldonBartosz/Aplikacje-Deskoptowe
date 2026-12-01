@@ -4,7 +4,15 @@ using System.Text;
 
 namespace Pilot
 {
-    internal class Wentylator
+    class Wentylator : Urzadzenie
     {
+        public int Bieg = 1;
+        public override void ZwiekszUstawienie()
+        {
+            if (Wlaczone && Bieg < 3)
+            {
+                Bieg = Bieg + 1;
+            }
+        }
     }
 }
