@@ -23,7 +23,11 @@
   <Folder Name="/C#/PolymorphismConsoleApp/">
     <Project Path="PolymorphismConsoleApp/PolymorphismConsoleApp.csproj" Id="6ae3bea6-a348-4d31-a4a0-85ad66266125" />
   </Folder>
-  <Folder Name="/C#/Tasks/">
+  <Folder Name="/C#/Tasks/" />
+  <Folder Name="/C#/Tasks/Pilot/">
+    <Project Path="Pilot/Pilot.csproj" Id="949d32b8-4394-4f1a-bbac-ecdf0b2a9593" />
+  </Folder>
+  <Folder Name="/C#/Tasks/Zlecenie druku/">
     <Project Path="ZlecenieDruku/ZlecenieDrukuApp.csproj" Id="1810b528-3743-4515-8c89-5ebba2a11a33" />
   </Folder>
   <Folder Name="/C++/" />
