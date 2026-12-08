@@ -20,8 +20,11 @@
   <Folder Name="/C#/05. PrinterTaskConsoleApp/">
     <Project Path="PrinterTaskConsoleApp/PrinterTaskConsoleApp.csproj" Id="6bc4a5ac-a5e7-4f82-8624-c472ee31fc0c" />
   </Folder>
-  <Folder Name="/C#/PolymorphismConsoleApp/">
+  <Folder Name="/C#/06.PolymorphismConsoleApp/">
     <Project Path="PolymorphismConsoleApp/PolymorphismConsoleApp.csproj" Id="6ae3bea6-a348-4d31-a4a0-85ad66266125" />
+  </Folder>
+  <Folder Name="/C#/07.ErrorConsoleApp/">
+    <Project Path="ErrorConsoleApp/ErrorConsoleApp.csproj" Id="6ef93c03-3a33-4be6-9a01-95c1d157bb06" />
   </Folder>
   <Folder Name="/C#/Tasks/" />
   <Folder Name="/C#/Tasks/Pilot/">
@@ -53,4 +56,9 @@
   <Folder Name="/C++/Strukturalne/03.Decision instructions/03. Loop While/WhileConsole/">
     <Project Path="../../../rerpozytorium/klasa-3B-2026-2027/Programowanie/C++/Strukturalne/03. Decision instructions/03. Loop While/LoopWhileConsoleApplication/LoopWhileConsoleApplication.vcxproj" Id="b82a4bd7-990c-4561-91dc-7a407b778409" />
   </Folder>
+  <Folder Name="/Egazms/" />
+  <Folder Name="/Egazms/2022-06/" />
+  <Folder Name="/Egazms/2023-01/" />
+  <Folder Name="/Egazms/2023-06/" />
+  <Folder Name="/Egazms/2025-01/" />
 </Solution>
