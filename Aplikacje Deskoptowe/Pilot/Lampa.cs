@@ -1,18 +1,14 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Pilot;
 
-namespace Pilot
+class Lampa : Urzadzenie
 {
-    class Lampa : Urzadzenie
+    public int Jasnosc = 25;
+
+    public override void ZwiekszUstawienie()
     {
-        public int Jasnosc = 25;
-        public override void ZwiekszUstawienie()
+        if (CzyWlaczone && Jasnosc < 100)
         {
-            if (Wlaczone && Jasnosc < 100)
-            {
-                Jasnosc = Jasnosc + 25;
-            }
+            Jasnosc += 25;
         }
     }
 }

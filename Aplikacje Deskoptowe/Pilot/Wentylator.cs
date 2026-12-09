@@ -1,18 +1,12 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Pilot
+﻿class Wentylator : Urzadzenie
 {
-    class Wentylator : Urzadzenie
+    public int Bieg = 1;
+
+    public override void ZwiekszUstawienie()
     {
-        public int Bieg = 1;
-        public override void ZwiekszUstawienie()
+        if (CzyWlaczone && Bieg < 3)
         {
-            if (Wlaczone && Bieg < 3)
-            {
-                Bieg = Bieg + 1;
-            }
+            Bieg++;
         }
     }
 }

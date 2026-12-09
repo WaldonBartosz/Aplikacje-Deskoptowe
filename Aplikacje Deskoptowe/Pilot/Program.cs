@@ -1,17 +1,35 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Pilot;
+using System;
 
-namespace Pilot
+class Program
 {
-    internal class Program
+    static void Main()
     {
-        
-            Lampa lampa = new Lampa();
-            Wentylator wentylator = new Wentylator();
-            Pilot pilot = new Pilot();
+        Lampa lampa = new Lampa();
+        Wentylator wentylator = new Wentylator();
 
-            pilot.Wlacz
-        
+        Pilot pilot = new Pilot(lampa);
+
+        pilot.Wlacz();
+        pilot.Zwieksz();
+        Console.WriteLine("Jasnosc lampy: " + lampa.Jasnosc + "%");
+
+        pilot.Wylacz();
+        pilot.Zwieksz();
+        pilot.Wlacz();
+        Console.WriteLine("Jasnosc lampy po ponownym wlaczeniu: " + lampa.Jasnosc + "%");
+
+        pilot.WybierzUrzadzenie(wentylator);
+        pilot.Wlacz();
+        pilot.Zwieksz();
+        pilot.Zwieksz();
+        pilot.Zwieksz();
+        Console.WriteLine("Bieg wentylatora: " + wentylator.Bieg);
+
+        pilot.WybierzUrzadzenie(lampa);
+        pilot.Zwieksz();
+        Console.WriteLine("Koncowa jasnosc lampy: " + lampa.Jasnosc + "%");
+
+        Console.ReadKey();
     }
 }

@@ -1,20 +1,16 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Pilot
+﻿abstract class Urzadzenie
 {
-    public abstract class Urzadzenie
+    public bool CzyWlaczone = false;
+
+    public void Wlacz()
     {
-        public bool Wlaczone = false;
-        public void Wlacz()
-        {
-            Wlaczone = true;
-        }
-        public void Wylacz()
-        {
-            Wlaczone = false;
-        }
-        public abstract void ZwiekszUstawienie();
+        CzyWlaczone = true;
     }
+
+    public void Wylacz()
+    {
+        CzyWlaczone = false;
+    }
+
+    public abstract void ZwiekszUstawienie();
 }

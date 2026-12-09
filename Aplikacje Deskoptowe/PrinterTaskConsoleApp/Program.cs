@@ -13,32 +13,35 @@ Napisz program obsługujący wydruk na wybranej drukarce.
 
 using PrinterTaskConsoleApp;
 
+// tworzymy drukarkę: nazwa "DzikaM", 10 arkuszy
 Printer printer = new Printer("DzikaM", 10);
 
-Printer selectedPrinter = printer;        // ta sama drukarka (druga nazwa)
-int initialPaperCount = printer.PaperCount; // kopia liczby 10
+// druga nazwa dla tej samej drukarki 
+Printer selectedPrinter = printer;
 
+// kopia liczby arkuszy (10) - zwykła liczba, osobna zmienna
+int initialPaperCount = printer.PaperCount;
+
+// pytamy o liczbę stron
 Console.Write("Podaj liczbę stron: ");
-string? input = Console.ReadLine();
+string? input = Console.ReadLine(); // wpisany tekst
 
+// próbujemy zamienić tekst na liczbę
 if (int.TryParse(input, out int pageCount))
 {
+    // udało się 
     bool result = selectedPrinter.Print(pageCount);
     Console.WriteLine($"Wynik wydruku: {result}");
 }
 else
 {
+    // nie udało się 
     Console.WriteLine("To nie jest liczba!");
 }
 
+// pokazujemy, ile papieru zostało
 Console.WriteLine($"printer: {printer.PaperCount}");
 Console.WriteLine($"selectedPrinter: {selectedPrinter.PaperCount}");
 Console.WriteLine($"initialPaperCount: {initialPaperCount}");
 
-/*
-Wyjaśnienie (np. wpisano 4):
 
-printer i selectedPrinter to jedna drukarka z dwiema nazwami,
-więc obie pokazują 6.
-initialPaperCount to zwykła kopia liczby, więc zostało 10.
-*/
